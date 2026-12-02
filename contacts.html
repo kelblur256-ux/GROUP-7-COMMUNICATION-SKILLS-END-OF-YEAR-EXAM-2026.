@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacts | District Digital Learning Hub</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <div class="in">
+        <a class="brand" href="index.html"><img class="brand__logo" src="Primary%20logo%401x.png" alt="District Digital Learning and Teachers Resource Hub"></a>
+        <nav aria-label="Main menu">
+          <a href="index.html">Home</a>
+          <a href="library.html">Virtual Library</a>
+          <a href="teachers.html">Teacher Corner</a>
+          <a href="students.html">Student Corner</a>
+          <a href="contacts.html" class=on aria-current=page>Contacts</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="page-hero__copy">
+          <p class="eyebrow">We're here to help</p>
+          <h1>Contacts</h1>
+          <p>Find your district contacts, read the latest notices, or send our team a message.</p>
+        </div>
+        <img class="hero-art" src="images/contacts.jpg" alt="Students studying and writing in class">
+      </section>
+      <h2>Noticeboard</h2>
+      <ul>
+        <li>The district examination timetable will be posted here two weeks before the exams.</li>
+        <li>Heads of schools: submit your staff list to the district office by Friday.</li>
+      </ul>
+      <h2>Directory</h2>
+      <div class="wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Office</th>
+              <th>Phone</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>District Education Officer</td>
+              <td><a href="tel:+256700000001">+256 700 000 001</a></td>
+              <td><a href="mailto:deo@district.example">deo@district.example</a></td>
+            </tr>
+            <tr>
+              <td>Educational Technology Coordinator</td>
+              <td><a href="tel:+256700000002">+256 700 000 002</a></td>
+              <td><a href="mailto:ict@district.example">ict@district.example</a></td>
+            </tr>
+            <tr>
+              <td>Inspector of Schools</td>
+              <td><a href="tel:+256700000003">+256 700 000 003</a></td>
+              <td><a href="mailto:inspector@district.example">inspector@district.example</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2 id="form" style="margin-top:1.5rem">Send us a message</h2>
+      <form id="contactForm" novalidate>
+        <div>
+          <label for="n">Full name</label>
+          <input id="n" name="name" autocomplete="name">
+          <div class="err" id="e1"></div>
+        </div>
+        <div>
+          <label for="r">I am a</label>
+          <select id="r" name="role">
+            <option value="">Choose a role</option>
+            <option>Student</option>
+            <option>Parent</option>
+            <option>Teacher</option>
+            <option>Other</option>
+          </select>
+          <div class="err" id="e2"></div>
+        </div>
+        <div>
+          <label for="s">Subject area or inquiry topic</label>
+          <input id="s" name="topic">
+          <div class="err" id="e3"></div>
+        </div>
+        <div>
+          <label for="m">Message</label>
+          <textarea id="m" name="message" rows="5"></textarea>
+          <div class="err" id="e4"></div>
+        </div>
+        <div>
+          <button class="btn" type="submit">Submit</button>
+        </div>
+      </form>
+      <div id="ok" role="status" aria-live="polite"></div>
+    </main>
+    <footer>
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div>
+            <a class="footer__brand" href="index.html"><img class="footer__logo" src="Primary%20logo%401x.png" alt="District Digital Learning and Teachers Resource Hub"></a>
+            <p class="footer__tagline">Learning resources and support for every school in the district.</p>
+          </div>
+          <nav class="footer__links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="library.html">Virtual Library</a>
+            <a href="teachers.html">Teacher Corner</a>
+            <a href="students.html">Student Corner</a>
+            <a href="contacts.html">Contact</a>
+          </nav>
+        </div>
+        <div class="footer__bottom">
+          <span>District Digital Learning &amp; Teacher Resource Hub</span>
+          <span>Prototype for the Ministry of Education</span>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
